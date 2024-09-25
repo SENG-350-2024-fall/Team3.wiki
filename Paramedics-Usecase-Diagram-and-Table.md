@@ -1,2 +1,1 @@
-![Paramedics_Usecase](https://github.com/user-attachments/assets/567dee30-8fce-4f5a-ae40-deddefaf9f0b)
-
+![Paramedics_Usecase](https://github.com/user-attachments/assets/37cdf036-f7ad-4eab-81f5-dce586575edb)
