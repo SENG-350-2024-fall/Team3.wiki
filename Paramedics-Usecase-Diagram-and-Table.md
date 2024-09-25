@@ -49,3 +49,15 @@
 | **Variations**    | The paramedics may need to update already existing information.<br>Paramedics may need to write in additional notes or include images/videos. |
 | **Non-Functional**| Ensure that access to the Database is well constructed as to not lose or corrupt the data.<br>Secure access to the database needs to be available. |
 | **Issues**        | The database can experience technical issues.<br>An incorrect data entry could lead to mismanagement of a patient. |
+
+| Element           | Details |
+|-------------------|---------|
+| **Use Case**      | Wait for Further Instructions |
+| **Description**   | Paramedics wait at the scene for further instructions from the medical staff based on the patient’s condition and results of the assessment. This specifically applies to situations where the patient's condition is non-critical but still requires monitoring. |
+| **Actors**        | Paramedics |
+| **Assumptions**   | Patient condition is stabilized but remains undetermined. The paramedics have an operational and open connection to the hospital. |
+| **Steps**         | 1. Complete the initial assessment.<br>2. Establish connection with medical staff.<br>3. Based on the patient’s evolving condition, receive and follow further instructions that are given. |
+| **Variations**    | Instructions may include staying with the patient, arranging transport to a facility, or administering further assessment or treatment. |
+| **Non-Functional**| The response from the medical staff must be quick.<br>Proper communication system must be in place that is clear and effective. |
+| **Issues**        | Patient care could be compromised if the instructions are delayed.<br>Incorrect actions could be taken due to miscommunication. |
+
