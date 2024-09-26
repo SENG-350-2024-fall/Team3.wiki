@@ -1,3 +1,4 @@
+![Screenshot 2024-09-23 232300](https://github.com/user-attachments/assets/649b67a1-8c68-4cb9-a727-4de4c76ac250)
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-10a4c494-7fff-e2d4-d26c-119ee4268018"><div dir="ltr" style="margin-left:0pt;" align="left">
@@ -31,5 +32,3 @@ Issues | How can the system be informed that the patient followed the orders?
 </div></b><!--EndFragment-->
 </body>
 </html>
-
-![Screenshot 2024-09-23 232300](https://github.com/user-attachments/assets/649b67a1-8c68-4cb9-a727-4de4c76ac250)
