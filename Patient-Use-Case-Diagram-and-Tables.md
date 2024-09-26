@@ -4,7 +4,8 @@
 |-------------------|---------|
 | **Use Case**      | Wait at Home until notified |
 | **Description**   | The following case shows a patient which completes the Virtual Triage and is told to wait at home until notified. |
-| **Actors**        | Primary Actor: Patient Secondary Actor: ED System |
+| **Actors**        | Primary Actor: Patient 
+<br> Secondary Actor: ED System |
 | **Assumptions**   | The ED system makes a correct assessment of the patient.
 The patient gives truthful answers to the questions asked to them. |
 | **Steps**         | The patient logs into the system.
