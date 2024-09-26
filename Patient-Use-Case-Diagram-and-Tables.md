@@ -5,11 +5,8 @@
 | **Use Case**      | Wait at Home until notified |
 | **Description**   | The following case shows a patient which completes the Virtual Triage and is told to wait at home until notified. |
 | **Actors**        | Primary Actor: Patient<br>Secondary Actor: ED System |
-| **Assumptions**   | The ED system makes a correct assessment of the patient.
-The patient gives truthful answers to the questions asked to them. |
-| **Steps**         | The patient logs into the system.
-The patient completes the Virtual Triage.
-The patient is told that they should stay home until notified. |
+| **Assumptions**   | The ED system makes a correct assessment of the patient.<br>The patient gives truthful answers to the questions asked to them. |
+| **Steps**         | The patient logs into the system.<br>The patient completes the Virtual Triage.<br>The patient is told that they should stay home until notified. |
 | **Variations**    | The patient might try to change answers and try triage again to get sooner treatment or still go in person sooner than assessed. |
 | **Non-Functional**| The ED system must ensure the patient receives notification within 30 seconds max after finishing assessment. |
 | **Issues**        | Patients might try to do more assessments to get treatment sooner. |
