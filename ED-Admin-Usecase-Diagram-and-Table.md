@@ -29,6 +29,6 @@
 | **Actors**        | Primary: ED Admin |
 | **Assumptions**   | The system provides an interface for updating triage rules. The admin has appropriate permissions to make changes. The updated criteria are based on current medical guidelines or best practices. |
 | **Steps**         | 1. The admin logs into the system and navigates to the triage criteria settings page.<br>2. The system displays the current triage criteria (e.g., symptom severity levels, patient categorization).<br>3. The admin reviews the existing criteria and identifies necessary changes.<br>4. The admin modifies the criteria by adding, removing, or adjusting categories, thresholds, or guidelines.<br>5. The system validates the new criteria for consistency and logic.<br>6. The admin confirms the changes and the system saves the updated criteria.<br>7. The updated criteria are applied to all future virtual triages.<br> |
-| **Variations**    | If the ED load is beyond maximum capacity, the system will notify the admin to make adjustments to the ED load. |
-| **Non-Functional**| The load data system must accurately reflect the real load in the ED. |
-| **Issues**        | Admin may not be able to update the system data in a timely manner. |
+| **Variations**    | If the updated criteria contain errors or conflicts, the system will notify the admin to review and fix the issues before saving. The admin can roll back to previous triage criteria if needed. |
+| **Non-Functional**| The system must validate the criteria to prevent inconsistencies or conflicting rules. The updated criteria should be applied immediately and without causing interruptions to ongoing triages. |
+| **Issues**        | Inaccurate or conflicting criteria may lead to improper triage decisions. |
