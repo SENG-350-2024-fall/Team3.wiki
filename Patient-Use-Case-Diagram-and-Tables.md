@@ -19,8 +19,7 @@
 | **Assumptions**   | The ED system makes a correct assessment of the patient.<br>The patient gives truthful answers to the questions asked to them. |
 | **Steps**         | The patient logs into the system.<br>The patient completes the Virtual Triage.<br>The patient is told that they should stay home and be treated themselves. |
 | **Variations**    | The patient might try to change answers and try triage again to get sooner treatment or still go in person sooner than assessed. |
-| **Non-Functional**| The ED system must ensure the patient receives notification within 30 seconds max after finishing assessment.
-<br>The ED system must give specific and practical instructions to the patient. |
+| **Non-Functional**| The ED system must ensure the patient receives notification within 30 seconds max after finishing assessment.<br>The ED system must give specific and practical instructions to the patient. |
 | **Issues**        | How can the system be informed that the patient followed the orders? |
 
 | Element           | Details |
