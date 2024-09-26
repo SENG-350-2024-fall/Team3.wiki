@@ -28,7 +28,7 @@
 | **Description**   | Allows the ED admin to update the virtual triage criteria used to assess and prioritize patients. This ensures that the triage system reflects up-to-date medical guidelines and optimizes patient care. |
 | **Actors**        | Primary: ED Admin |
 | **Assumptions**   | The system provides an interface for updating triage rules. The admin has appropriate permissions to make changes. The updated criteria are based on current medical guidelines or best practices. |
-| **Steps**         | 1. The admin logs into the system and navigates to the triage criteria settings page.
+| **Steps**         | 1. The admin logs into the system and navigates to the triage criteria settings page.<br>
 2. The system displays the current triage criteria (e.g., symptom severity levels, patient categorization).<br>
 3. The admin reviews the existing criteria and identifies necessary changes.<br>
 4. The admin modifies the criteria by adding, removing, or adjusting categories, thresholds, or guidelines.<br>
