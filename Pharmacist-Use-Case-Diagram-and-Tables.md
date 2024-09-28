@@ -33,6 +33,42 @@
 | **Non-Functional**| The pharmacist must respond within 2 minutes when flagged for support. |
 | **Issues**        | Patients might misunderstand the triage questions despite assistance. |
 
+| Element           | Details |
+|-------------------|---------|
+| **Use Case**      | Notify Patients to Pick Up Medication |
+| **Description**   | Pharmacists notify patients when it is time to pick up their medication based on the triage results and queue status. |
+| **Actors**        | Primary Actor: Pharmacist<br>Secondary Actor: Patient |
+| **Assumptions**   | The patient is reachable and follows the notification. |
+| **Steps**         | The pharmacist sends a notification to the patient when it’s time for them to pick up their medication.<br>The system confirms the notification has been received. |
+| **Variations**    | The patient might not respond or show up, requiring follow-up. |
+| **Non-Functional**| Notifications should be sent immediately once the decision is made. |
+| **Issues**        | Patients might miss notifications or arrive late. |
+
+| Element           | Details |
+|-------------------|---------|
+| **Use Case**      | Perform In-Person Triage |
+| **Description**   | Pharmacists handle the in-person triage process for patients who require physical assessment after virtual triage. |
+| **Actors**        | Primary Actor: Pharmacist<br>Secondary Actor: Patient |
+| **Assumptions**   | Patients shows up for in-person triage as instructed. |
+| **Steps**         | The patient arrives.<br>The pharmacist performs the in-person triage. |
+| **Variations**    | Patients may arrive late, requiring rescheduling. |
+| **Non-Functional**| Triage should be completed within 10 minutes of the patient’s arrival. |
+| **Issues**        | Delays in triage may lead to overcrowding or bottlenecks. |
+
+| Element           | Details |
+|-------------------|---------|
+| **Use Case**      | Prepare Medication |
+| **Description**   | Pharmacists prepare prescribed medication for patients to pick up after their visit or triage. |
+| **Actors**        | Primary Actor: Pharmacist<br>Secondary Actor: ED System |
+| **Assumptions**   | Prescriptions are correctly entered in the system. |
+| **Steps**         | The pharmacist receives the prescription.<br>The pharmacist prepares the medication for the patient. |
+| **Variations**    | The patient may not arrive for pickup or ask for alternative medications. |
+| **Non-Functional**| Medications should be prepared and available within 15 minutes of the prescription. |
+| **Issues**        | Medication errors or delays in preparation might occur. |
+
+
+
+
 
 
 
