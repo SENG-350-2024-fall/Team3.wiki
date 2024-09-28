@@ -1,5 +1,17 @@
 ![Usecase](https://github.com/user-attachments/assets/4568b9e8-c4b7-4149-aac3-8ca16e2376c1)
 
+| Element           | Details |
+|-------------------|---------|
+| **Use Case**      | Review Virtual Triage Results |
+| **Description**   | Review the outcomes of virtual triage to assess patients’ conditions and determine further action. |
+| **Actors**        | Primary Actor: Pharmacist<br>Secondary Actor: ED System |
+| **Assumptions**   | Virtual triage results are accurate and reliable. |
+| **Steps**         | The pharmacist logs into the system.<br>The pharmacist reviews triage results.<br>The pharmacist determines if the patient should come in for further care. |
+| **Variations**    | The pharmacist might escalate a case to a clinician for further evaluation. |
+| **Non-Functional**| Results must be reviewed within 5 minutes of availability. |
+| **Issues**        | Misinterpretation of triage results or system delays in displaying results. |
+
+
 
 
 
