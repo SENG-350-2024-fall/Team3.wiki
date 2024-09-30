@@ -12,3 +12,39 @@ Non-Functional | Scalability: The system should scale to support large numbers o
 Issues | Data Accuracy: If the real-time data from hospitals is inaccurate or delayed, patients may select an ED expecting lower wait times, only to find it overcrowded when they arrive.Patient Mobility: Patients may not be willing or able to travel to a less crowded ED, especially if they are in severe pain or have mobility challenges.Hospital Participation: Not all hospitals may be willing to share their real-time capacity data with Mister Ed, reducing the system’s effectiveness in certain regions.
 
 </div></b>
+
+
+
+| **Use Case**              | **Perform Virtual Triage**                |
+|---------------------------|-------------------------------------------|
+| **Actor(s)**              | Nurse, Patient                            |
+| **Preconditions**         | Patient is registered in the system.     |
+| **Postconditions**        | Patient's symptoms assessed; a course of action is determined. |
+| **Main Flow**             | 1. Patient initiates virtual triage. <br> 2. Nurse conducts the triage. <br> 3. Nurse assesses symptoms and provides recommendations. |
+| **Alternate Flow**        | 1. If the nurse determines the patient needs in-person evaluation, they will refer the patient to the ED. |
+
+
+| **Use Case**              | **Provide Advice via Hotline**            |
+|---------------------------|-------------------------------------------|
+| **Actor(s)**              | Nurse, Patient                            |
+| **Preconditions**         | Patient contacts the nurse via hotline.  |
+| **Postconditions**        | Patient receives medical advice and guidance. |
+| **Main Flow**             | 1. Patient calls the hotline. <br> 2. Nurse answers the call. <br> 3. Nurse provides advice based on the patient’s concerns. |
+| **Alternate Flow**        | 1. If the nurse determines the patient requires further assistance, they will advise a visit to the ED or a primary care clinic. |
+
+
+| **Use Case**              | **Perform In-Person Triage**              |
+|---------------------------|-------------------------------------------|
+| **Actor(s)**              | Nurse, Patient, ED                        |
+| **Preconditions**         | Patient referred for in-person triage.   |
+| **Postconditions**        | Patient assessed; next steps determined (e.g., treatment, waiting). |
+| **Main Flow**             | 1. Patient arrives at the ED for in-person triage. <br> 2. Nurse conducts the triage assessment. <br> 3. Nurse determines the urgency and nature of the patient's condition. |
+| **Alternate Flow**        | 1. If the patient is stable, the nurse may recommend they wait at home until called back. |
+
+| **Use Case**              | **Update ED Capacity**                    |
+|---------------------------|-------------------------------------------|
+| **Actor(s)**              | Nurse                                      |
+| **Preconditions**         | Nurse has access to the ED capacity management system. |
+| **Postconditions**        | ED capacity information is updated in the system. |
+| **Main Flow**             | 1. Nurse logs into the system. <br> 2. Nurse navigates to the capacity update section. <br> 3. Nurse inputs current ED capacity data. <br> 4. Nurse saves the updates. |
+| **Alternate Flow**        | 1. If there is an error in input, the system prompts the nurse to correct it. |
