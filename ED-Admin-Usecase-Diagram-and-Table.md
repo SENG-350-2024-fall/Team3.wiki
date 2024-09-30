@@ -1,5 +1,4 @@
-
-![Screenshot 2024-09-30 at 3 40 27 PM](https://github.com/user-attachments/assets/b9bae2f3-7039-4394-88ae-540ab9b47b4c)
+![Screenshot 2024-09-25 180011](https://github.com/user-attachments/assets/dc737ec7-73c1-4a69-8518-3c20ed05b4ac)
 
 | Element           | Details |
 |-------------------|---------|
