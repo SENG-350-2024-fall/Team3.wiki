@@ -1,4 +1,6 @@
-![Screenshot 2024-09-23 232300](https://github.com/user-attachments/assets/649b67a1-8c68-4cb9-a727-4de4c76ac250)
+
+![Patient Usecase](https://github.com/user-attachments/assets/3e264fe4-68ba-47bb-af97-54fc7bdf8964)
+
 
 | Element           | Details |
 |-------------------|---------|
