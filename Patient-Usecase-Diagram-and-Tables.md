@@ -35,7 +35,7 @@
 
 | Element           | Details |
 |-------------------|---------|
-| **Use Case**      | Virtual_Triage_ED_Patients |
+| **Use Case**      | Virtual Triage ED Patients |
 | **Description**   | The following use case allows the patients to access the virtual triage system through the Mister Ed platform. It assesses their condition and directs them accordingly in regard to whether the patient should visit a primary care provider, take over-the-counter medication, wait for further instructions, make a virtual appointment with a care provider, or visit the emergency department. |
 | **Actors**        | Primary Actor: Patient<br>Secondary Actors: Primary Care Providers, ED System, Virtual Primary Care Providers, Triage Nurse/Assistant. |
 | **Assumptions**   | The triage algorithm accurately and successfully assesses patient symptoms.<br>There is a communication link between the patient, Mister Ed, and the healthcare providers.<br>The patient has access to the Mister Ed platform either through a dedicated app or a web application. |
@@ -46,7 +46,7 @@
 
 | Element           | Details |
 |-------------------|---------|
-| **Use Case**      | Emergency_Department_Recieves_Urgent_Triaged_Patient_And_Prioiitize |
+| **Use Case**      | Emergency Department Recieves Urgent Triaged Patient And Prioiitize |
 | **Description**   | The emergency department utilizing the Mr Ed system receives a patient that completed the virtual triage and will require medical assistance urgently in the ER. |
 | **Actors**        | Primary actor: Emergency room department<br>Secondary actor: paramedics, patient  |
 | **Assumptions**   | The emergency room has fully implemented the Mr Ed system within their ER priority scheduling<br>There are already other patients in the ER priority queue |
