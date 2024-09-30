@@ -1,4 +1,6 @@
-![Paramedics_Usecase_2](https://github.com/user-attachments/assets/6157cd6d-0273-4e7d-87ef-996e10fbf850)
+
+![Paramedics Usecase](https://github.com/user-attachments/assets/21c1ce9d-3a79-450f-bce7-68939a23fbdd)
+
 
 
 | Element           | Details |
