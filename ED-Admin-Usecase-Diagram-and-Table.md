@@ -37,7 +37,7 @@
 |-------------------|---------|
 | **Use Case**      | Consult with Nurse/Clinician |
 | **Description**   | Enables patients to consult with a nurse or clinician through the system (via phone or online) to receive medical advice, clarify triage results, or get recommendations for appropriate care. This consultation helps patients decide on the next steps based on their symptoms. |
-| **Actors**        | Primary: Patient<br>Secondary: Nurse/Clinician |
+| **Actors**        | Primary: Nurse/Clinician<br>Secondary: Patient |
 | **Assumptions**   | The system provides communication tools (e.g., phone, chat, or video call) for consulting with a nurse or clinician. The nurse or clinician is available and has access to the patient’s triage information. The patient is able to accurately describe their symptoms during the consultation. |
 | **Steps**         | 1. The patient requests a consultation through the system (phone or online).<br>2. The system connects the patient with an available nurse or clinician.<br>3. The nurse/clinician reviews the patient’s triage results and medical history if available.<br>4. The patient describes their current symptoms or concerns to the nurse/clinician.<br>5. The nurse/clinician provides advice, which may include recommending an ED visit, a primary care visit, over-the-counter medication, or home care.<br> 6. The nurse/clinician updates the system with the consultation results and recommendations.|
 | **Variations**    | The consultation may be via phone, chat, or video depending on system capabilities and patient preferences. If the nurse/clinician is unavailable, the system might schedule a future consultation or offer advice from the system’s knowledge base. |
