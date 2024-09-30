@@ -43,3 +43,15 @@
 | **Variations**    | The consultation may be via phone, chat, or video depending on system capabilities and patient preferences. If the nurse/clinician is unavailable, the system might schedule a future consultation or offer advice from the system’s knowledge base. |
 | **Non-Functional**| The consultation system must ensure secure communication to protect patient privacy. The system should support multiple communication channels and provide real-time access to patient data. |
 | **Issues**        | Network or system failures could disrupt the consultation process. The nurse/clinician may not have enough information to make a clear recommendation. |
+
+
+| **Element**           | **Details** |
+|-----------------------|-------------|
+| **Use Case**          | Manage Staff Schedules |
+| **Description**       | Enables the ED Admin to create, update, and manage the work schedules of ED staff, including doctors, nurses, and other support personnel. This ensures proper staffing coverage for different shifts, especially during peak hours or emergencies. |
+| **Actors**            | Primary: ED Admin <br> Secondary: ED Staff (doctors, nurses, support staff) |
+| **Assumptions**       | - The system is connected to a database of current staff availability and their work preferences. <br> - The system has predefined shift templates or schedules that the ED Admin can modify. <br> - The ED Admin has the authority to modify or approve the schedules. |
+| **Steps**             | 1. The ED Admin logs into the system and navigates to the "Staff Scheduling" section. <br> 2. The system displays the current staffing schedules for the ED. <br> 3. The ED Admin reviews the schedules and identifies any gaps or overbooked shifts. <br> 4. The ED Admin creates new schedules or updates existing ones by assigning staff to specific shifts. <br> 5. The system checks for conflicts (e.g., overlapping shifts, staff on leave) and prompts the ED Admin to resolve any issues. <br> 6. The ED Admin confirms the updated schedule, and the system notifies the affected staff members. |
+| **Variations**        | - The system may offer suggestions for filling scheduling gaps based on staff availability or previous shift preferences. <br> - In case of emergencies or sudden staffing shortages, the system may provide recommendations for shift adjustments or call in additional staff. |
+| **Non-Functional Requirements** | The system must handle scheduling data efficiently and provide real-time updates to both the admin and staff. Notifications must be sent immediately to ensure that staff are aware of schedule changes. |
+| **Issues**            | - Scheduling conflicts (e.g., double bookings, staff availability) might arise and need to be resolved manually. <br> - Sudden changes in staffing (e.g., due to illness or emergencies) could require rapid adjustments to the schedule. <br> - Staff might not receive timely notifications if the system experiences delays or errors. |
