@@ -32,3 +32,15 @@
 | **Variations**    | If the updated criteria contain errors or conflicts, the system will notify the admin to review and fix the issues before saving. The admin can roll back to previous triage criteria if needed. |
 | **Non-Functional**| The system must validate the criteria to prevent inconsistencies or conflicting rules. The updated criteria should be applied immediately and without causing interruptions to ongoing triages. |
 | **Issues**        | Inaccurate or conflicting criteria may lead to improper triage decisions. |
+
+| Element           | Details |
+|-------------------|---------|
+| **Use Case**      | Consult with Nurse/Clinician |
+| **Description**   | Enables patients to consult with a nurse or clinician through the system (via phone or online) to receive medical advice, clarify triage results, or get recommendations for appropriate care. This consultation helps patients decide on the next steps based on their symptoms. |
+| **Actors**        | Primary: Patient<br>
+Secondary: Nurse/Clinician |
+| **Assumptions**   | The system provides communication tools (e.g., phone, chat, or video call) for consulting with a nurse or clinician. The nurse or clinician is available and has access to the patient’s triage information. The patient is able to accurately describe their symptoms during the consultation. |
+| **Steps**         | 1. The patient requests a consultation through the system (phone or online).<br>2. The system connects the patient with an available nurse or clinician.<br>3. The nurse/clinician reviews the patient’s triage results and medical history if available.<br>4. The patient describes their current symptoms or concerns to the nurse/clinician.<br>5. The nurse/clinician provides advice, which may include recommending an ED visit, a primary care visit, over-the-counter medication, or home care.<br> 6. The nurse/clinician updates the system with the consultation results and recommendations.|
+| **Variations**    | The consultation may be via phone, chat, or video depending on system capabilities and patient preferences. If the nurse/clinician is unavailable, the system might schedule a future consultation or offer advice from the system’s knowledge base. |
+| **Non-Functional**| The consultation system must ensure secure communication to protect patient privacy. The system should support multiple communication channels and provide real-time access to patient data. |
+| **Issues**        | Network or system failures could disrupt the consultation process. The nurse/clinician may not have enough information to make a clear recommendation. |
