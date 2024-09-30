@@ -1,4 +1,5 @@
-![Screenshot 2024-09-25 180011](https://github.com/user-attachments/assets/dc737ec7-73c1-4a69-8518-3c20ed05b4ac)
+![ZP71Ri8m38RlUGghft6OzWOJ2BWDDC76tMfTi9QcA7M7qBHtdmc9rAo2hQSa_-VO-Jhj1BtqZJNcYEK7xWcAvGAsWdLTm9S1_R2KraCngnfsqDQmN1I07OJz45ZtlgEdkMN79QCBK3WptyP4vXM5oKd8udhGUSMTa8Tb1TkphfeqmSCAdGBQ6LvQh2RNm_TZXKBmvlcIpJqBwNAILSGUi6](https://github.com/user-attachments/assets/4f0031ca-0025-469e-b3e1-fa4c1cc872a0)
+
 
 | Element           | Details |
 |-------------------|---------|
