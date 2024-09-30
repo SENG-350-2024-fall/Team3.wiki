@@ -1,1 +1,15 @@
 ![Screenshot 2024-09-30 at 1 47 35 PM](https://github.com/user-attachments/assets/b390c470-d28c-45e1-8c69-f3c469cfc382)
+
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-4e6c8344-7fff-fbd6-29ba-f0599758b0cd"><div dir="ltr" style="margin-left:0pt;" align="left">
+Use Case | Tracking ED Capacity Across Multiple Locations
+-- | --
+Description | Mister Ed offers patients a tool to compare the real-time capacity of nearby EDs, helping them choose the best location for quicker service. By displaying current load and average wait times at each facility, the system optimizes patient distribution across hospitals, reducing wait times and overloading.
+Actors | Nurse, Patient, Mister Ed system, ED staff
+Assumptions | The virtual triage system is capable of assessing high-risk conditions accurately.Mister Ed has access to real-time ED staffing and availability to adjust priorities.Patients have internet access and the ability to use the system.ED staff receive notifications about critical cases instantly.
+Steps | The patient uses the Mister Ed system to report symptoms such as severe chest pain.The system collects relevant information about symptoms, medical history, and any pre-existing conditions.Mister Ed analyzes the input and identifies the patient as high-risk.The system instructs the patient to immediately go to the ED and notifies the staff of the impending arrival of a critical case.ED staff prepare for the patient’s arrival, ensuring they receive immediate treatment upon arrival.
+Variations | Capacity Surge: If all local EDs are at full capacity, Mister Ed may recommend the patient either wait at home or seek alternative care at a primary care clinic or urgent care center.Distance Factor: Some patients may prioritize shorter travel distance over lower wait times, so Mister Ed allows filtering results by proximity.
+Non-Functional | Scalability: The system should scale to support large numbers of users in dense urban areas with multiple EDs.Performance: The system must handle real-time data queries quickly, providing accurate and up-to-date information on ED capacity.Availability: The system must be available 24/7 since patients may need ED services at any time.Integration: Mister Ed must integrate seamlessly with hospital information systems to retrieve real-time data.
+Issues | Data Accuracy: If the real-time data from hospitals is inaccurate or delayed, patients may select an ED expecting lower wait times, only to find it overcrowded when they arrive.Patient Mobility: Patients may not be willing or able to travel to a less crowded ED, especially if they are in severe pain or have mobility challenges.Hospital Participation: Not all hospitals may be willing to share their real-time capacity data with Mister Ed, reducing the system’s effectiveness in certain regions.
+
+</div></b>
