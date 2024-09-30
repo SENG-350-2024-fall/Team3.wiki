@@ -44,39 +44,3 @@
 | **Variations**    | The consultation may be via phone, chat, or video depending on system capabilities and patient preferences. If the nurse/clinician is unavailable, the system might schedule a future consultation or offer advice from the system’s knowledge base. |
 | **Non-Functional**| The consultation system must ensure secure communication to protect patient privacy. The system should support multiple communication channels and provide real-time access to patient data. |
 | **Issues**        | Network or system failures could disrupt the consultation process. The nurse/clinician may not have enough information to make a clear recommendation. |
-
-
-
-| **Use Case**              | **Perform Virtual Triage**                |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse, Patient                            |
-| **Preconditions**         | Patient is registered in the system.     |
-| **Postconditions**        | Patient's symptoms assessed; a course of action is determined. |
-| **Main Flow**             | 1. Patient initiates virtual triage. <br> 2. Nurse conducts the triage. <br> 3. Nurse assesses symptoms and provides recommendations. |
-| **Alternate Flow**        | 1. If the nurse determines the patient needs in-person evaluation, they will refer the patient to the ED. |
-
-
-| **Use Case**              | **Provide Advice via Hotline**            |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse, Patient                            |
-| **Preconditions**         | Patient contacts the nurse via hotline.  |
-| **Postconditions**        | Patient receives medical advice and guidance. |
-| **Main Flow**             | 1. Patient calls the hotline. <br> 2. Nurse answers the call. <br> 3. Nurse provides advice based on the patient’s concerns. |
-| **Alternate Flow**        | 1. If the nurse determines the patient requires further assistance, they will advise a visit to the ED or a primary care clinic. |
-
-
-| **Use Case**              | **Perform In-Person Triage**              |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse, Patient, ED                        |
-| **Preconditions**         | Patient referred for in-person triage.   |
-| **Postconditions**        | Patient assessed; next steps determined (e.g., treatment, waiting). |
-| **Main Flow**             | 1. Patient arrives at the ED for in-person triage. <br> 2. Nurse conducts the triage assessment. <br> 3. Nurse determines the urgency and nature of the patient's condition. |
-| **Alternate Flow**        | 1. If the patient is stable, the nurse may recommend they wait at home until called back. |
-
-| **Use Case**              | **Update ED Capacity**                    |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse                                      |
-| **Preconditions**         | Nurse has access to the ED capacity management system. |
-| **Postconditions**        | ED capacity information is updated in the system. |
-| **Main Flow**             | 1. Nurse logs into the system. <br> 2. Nurse navigates to the capacity update section. <br> 3. Nurse inputs current ED capacity data. <br> 4. Nurse saves the updates. |
-| **Alternate Flow**        | 1. If there is an error in input, the system prompts the nurse to correct it. |
