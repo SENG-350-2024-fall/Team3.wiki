@@ -13,38 +13,30 @@ Issues | Data Accuracy: If the real-time data from hospitals is inaccurate or de
 
 </div></b>
 
+| **Description**          | Conduct a virtual assessment of the patient's symptoms to determine the appropriate course of action. |
+|--------------------------|-----------------------------------------------------------------------------------------------------|
+| **Actors**               | Nurse, Patient                                                                                      |
+| **Assumptions**          | Patient has access to the internet and is registered in the system.                               |
+| **Steps**                | 1. Patient initiates virtual triage. <br> 2. Nurse conducts the triage. <br> 3. Nurse assesses symptoms and provides recommendations. |
+| **Variations**           | If the nurse determines the patient needs in-person evaluation, they will refer the patient to the ED. |
+| **Non-Functional**       | The system should be accessible and responsive during peak hours.                                 |
+| **Issues**               | Internet connectivity issues may affect the triage process.                                      |
 
+| **Description**          | Provide medical advice and guidance to patients who contact the hotline.                          |
+|--------------------------|-----------------------------------------------------------------------------------------------------|
+| **Actors**               | Nurse, Patient                                                                                      |
+| **Assumptions**          | Patient contacts the nurse through a functioning hotline.                                          |
+| **Steps**                | 1. Patient calls the hotline. <br> 2. Nurse answers the call. <br> 3. Nurse provides advice based on the patient’s concerns. |
+| **Variations**           | If the nurse determines the patient requires further assistance, they will advise a visit to the ED or a primary care clinic. |
+| **Non-Functional**       | The hotline should have minimal wait time for patients.                                            |
+| **Issues**               | High call volume may lead to longer wait times for patients.                                       |
 
-| **Use Case**              | **Perform Virtual Triage**                |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse, Patient                            |
-| **Preconditions**         | Patient is registered in the system.     |
-| **Postconditions**        | Patient's symptoms assessed; a course of action is determined. |
-| **Main Flow**             | 1. Patient initiates virtual triage. <br> 2. Nurse conducts the triage. <br> 3. Nurse assesses symptoms and provides recommendations. |
-| **Alternate Flow**        | 1. If the nurse determines the patient needs in-person evaluation, they will refer the patient to the ED. |
+| **Description**          | Assess patients in-person to determine urgency and required care.                                 |
+|--------------------------|-----------------------------------------------------------------------------------------------------|
+| **Actors**               | Nurse, Patient, ED                                                                                 |
+| **Assumptions**          | Patient arrives at the ED for in-person triage.                                                  |
+| **Steps**                | 1. Patient arrives at the ED for in-person triage. <br> 2. Nurse conducts the triage assessment. <br> 3. Nurse determines the urgency and nature of the patient's condition. |
+| **Variations**           | If the patient is stable, the nurse may recommend they wait at home until called back.           |
+| **Non-Functional**       | The triage process should be completed within a reasonable time frame.                           |
+| **Issues**               | Inadequate space or staff may slow down the triage process.                                      |
 
-
-| **Use Case**              | **Provide Advice via Hotline**            |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse, Patient                            |
-| **Preconditions**         | Patient contacts the nurse via hotline.  |
-| **Postconditions**        | Patient receives medical advice and guidance. |
-| **Main Flow**             | 1. Patient calls the hotline. <br> 2. Nurse answers the call. <br> 3. Nurse provides advice based on the patient’s concerns. |
-| **Alternate Flow**        | 1. If the nurse determines the patient requires further assistance, they will advise a visit to the ED or a primary care clinic. |
-
-
-| **Use Case**              | **Perform In-Person Triage**              |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse, Patient, ED                        |
-| **Preconditions**         | Patient referred for in-person triage.   |
-| **Postconditions**        | Patient assessed; next steps determined (e.g., treatment, waiting). |
-| **Main Flow**             | 1. Patient arrives at the ED for in-person triage. <br> 2. Nurse conducts the triage assessment. <br> 3. Nurse determines the urgency and nature of the patient's condition. |
-| **Alternate Flow**        | 1. If the patient is stable, the nurse may recommend they wait at home until called back. |
-
-| **Use Case**              | **Update ED Capacity**                    |
-|---------------------------|-------------------------------------------|
-| **Actor(s)**              | Nurse                                      |
-| **Preconditions**         | Nurse has access to the ED capacity management system. |
-| **Postconditions**        | ED capacity information is updated in the system. |
-| **Main Flow**             | 1. Nurse logs into the system. <br> 2. Nurse navigates to the capacity update section. <br> 3. Nurse inputs current ED capacity data. <br> 4. Nurse saves the updates. |
-| **Alternate Flow**        | 1. If there is an error in input, the system prompts the nurse to correct it. |
