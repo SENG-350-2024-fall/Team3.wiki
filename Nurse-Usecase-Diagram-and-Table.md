@@ -27,12 +27,11 @@
 | **Non-Functional**       | The hotline should have minimal wait time for patients.                                            |
 | **Issues**               | High call volume may lead to longer wait times for patients.                                       |
 
-| **Description**          | Assess patients in-person to determine urgency and required care.                                 |
-|--------------------------|-----------------------------------------------------------------------------------------------------|
-| **Actors**               | Nurse, Patient, ED                                                                                 |
-| **Assumptions**          | Patient arrives at the ED for in-person triage.                                                  |
-| **Steps**                | 1. Patient arrives at the ED for in-person triage. <br> 2. Nurse conducts the triage assessment. <br> 3. Nurse determines the urgency and nature of the patient's condition. |
-| **Variations**           | If the patient is stable, the nurse may recommend they wait at home until called back.           |
-| **Non-Functional**       | The triage process should be completed within a reasonable time frame.                           |
-| **Issues**               | Inadequate space or staff may slow down the triage process.                                      |
-
+| **Description**    | Nurses assess patients who arrive at the ED to determine the urgency of their condition and the type of care required, ensuring timely treatment and resource allocation. |
+|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Actors**          | Nurse, Patient, ED staff, Doctor                                                                                                                                  |
+| **Assumptions**     | Patients provide accurate information about their symptoms. Nurses are trained to assess conditions effectively. The system supports efficient patient flow management. |
+| **Steps**           | 1. Patient arrives at the ED and checks in. <br> 2. Nurse greets the patient and gathers initial information about symptoms and medical history. <br> 3. Nurse performs a preliminary assessment, measuring vital signs and observing the patient’s condition. <br> 4. Based on the assessment, the nurse categorizes the urgency level (e.g., critical, urgent, non-urgent). <br> 5. If urgent care is needed, the nurse notifies the doctor and prepares the patient for immediate treatment. <br> 6. For non-urgent cases, the nurse provides instructions for care and may schedule follow-up appointments. <br> 7. The system logs the assessment and updates patient records for future reference. |
+| **Variations**      | - If the patient is critical, they may be fast-tracked for immediate treatment. <br> - If the ED is busy, triage protocols may require the nurse to prioritize patients based on urgency. |
+| **Non-Functional**  | - Process must be efficient to reduce patient wait times. <br> - The assessment system should provide quick access to patient history and previous visits. <br> - Training programs must be in place to ensure nurses are up to date on assessment techniques. |
+| **Issues**          | - Misassessment of urgency can lead to delayed treatment. <br> - Patients may withhold information, impacting assessment accuracy. <br> - High patient volume may strain resources and affect care quality. |
