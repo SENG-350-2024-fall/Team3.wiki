@@ -34,16 +34,17 @@
 | **Non-Functional**| The system must validate the criteria to prevent inconsistencies or conflicting rules. The updated criteria should be applied immediately and without causing interruptions to ongoing triages. |
 | **Issues**        | Inaccurate or conflicting criteria may lead to improper triage decisions. |
 
-| Element           | Details |
-|-------------------|---------|
-| **Use Case**      | Consult with Nurse/Clinician |
-| **Description**   | Enables patients to consult with a nurse or clinician through the system (via phone or online) to receive medical advice, clarify triage results, or get recommendations for appropriate care. This consultation helps patients decide on the next steps based on their symptoms. |
-| **Actors**        | Primary: Admin or Nurse/Clinician<br>Secondary: Patient |
-| **Assumptions**   | The system provides communication tools (e.g., phone, chat, or video call) for consulting with a nurse or clinician. The nurse or clinician is available and has access to the patient’s triage information. The patient is able to accurately describe their symptoms during the consultation. |
-| **Steps**         | 1. The patient requests a consultation through the system (phone or online).<br>2. The system connects the patient with an available nurse or clinician.<br>3. The nurse/clinician reviews the patient’s triage results and medical history if available.<br>4. The patient describes their current symptoms or concerns to the nurse/clinician.<br>5. The nurse/clinician provides advice, which may include recommending an ED visit, a primary care visit, over-the-counter medication, or home care.<br> 6. The nurse/clinician updates the system with the consultation results and recommendations.|
-| **Variations**    | The consultation may be via phone, chat, or video depending on system capabilities and patient preferences. If the nurse/clinician is unavailable, the system might schedule a future consultation or offer advice from the system’s knowledge base. |
-| **Non-Functional**| The consultation system must ensure secure communication to protect patient privacy. The system should support multiple communication channels and provide real-time access to patient data. |
-| **Issues**        | Network or system failures could disrupt the consultation process. The nurse/clinician may not have enough information to make a clear recommendation. |
+| **Element**           | **Details** |
+|-----------------------|-------------|
+| **Use Case**          | Manage ED Resource Inventory |
+| **Description**       | Allows the ED Admin to track and manage the availability of critical resources in the emergency department (e.g., medical supplies, equipment, medications). This ensures that the ED is well-stocked to handle patient needs and emergencies without resource shortages. |
+| **Actors**            | Primary: ED Admin |
+| **Assumptions**       | The system maintains a real-time inventory of all ED resources. <br> The ED Admin has access to the inventory management interface. <br> The system alerts the Admin when resources fall below critical levels. |
+| **Steps**             | 1. The ED Admin navigates to the "Resource Inventory" section. <br> 2. The system displays current inventory levels of supplies and equipment. <br> 3. The Admin reviews inventory and updates stock levels if necessary. <br> 4. The Admin orders new resources when stock falls below a threshold. |
+| **Variations**        | The system may automatically generate supply orders when inventory is low. <br> The Admin may receive alerts for critically needed supplies. |
+| **Non-Functional Requirements** | The system must update resource levels in real-time and ensure accuracy. It should support integration with third-party suppliers for easy ordering. |
+| **Issues**            | Errors in resource tracking may lead to over-ordering or shortages. |
+
 
 
 | **Element**           | **Details** |
