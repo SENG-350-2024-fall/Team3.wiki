@@ -1,1 +1,1 @@
-Welcome to the Team3 wiki!
+The MisterED System is a system that receives information from all sorts of patients and evaluates if they patient needs an ED, or else it gives a suggestion for their next step moving forward.
