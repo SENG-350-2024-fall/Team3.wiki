@@ -160,7 +160,7 @@ Exception handling is a useful tool for the system, that helps ensure that error
 ### 5. Load Balancing and Resource Managment
 The system needs to have load balancing and efficient resource management inorder to help the system handle concurrent requests more effectively and efficiently, this helps reduce response time and is a good measure in preventing overload. In the case the mister_ed application, a Waitress WSGI server implementation takes place where Waitress is used as a production-ready WSGI server, which efficiently manages concurrent requests. Caching is the second component of the implementation where Django's caching is enabled for frequently used/accessed views which helps reduce the load on the servers.
 
-'''python
+```python
 CACHES = {
     'default': {
         'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
@@ -174,9 +174,9 @@ from django.views.decorators.cache import cache_page
 @cache_page(60 * 15)
 @login_required
 def appointment_list(request):
-'''
+```
 
-'''
+```
 waitress-serve --port=8000 mysite.wsgi:application
 ```
 
