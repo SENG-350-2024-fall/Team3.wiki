@@ -180,3 +180,9 @@ def appointment_list(request):
 waitress-serve --port=8000 mysite.wsgi:application
 ```
 
+# 4. Testing the Quality Attribute
+* For fault detection, the test method involves simulating errors in views such as triage for example and checking that the error.log captures these errors correctly.
+* For fault recovery, test through triggering booking failures and confirming that the retry mechanism functions as expected and allows up to 3 retries.
+*Redundancy is tested through simulating primary database failure and seeing that the data can still be accessed due to the replica.
+*Exception Handling is tested by forcing exceptions in views and confirming that error pages such as 500.html are displayed to the user. 
+* Load balancing is a bit more complex as it requires the database to be moved from localhost to some location that is accessible by multiple devices, testing would most likely involve trying to perform load testing with multiple users. Cache can be enables and disabled to see the difference in performance.
