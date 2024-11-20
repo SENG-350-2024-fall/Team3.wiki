@@ -12,7 +12,7 @@ Key components include:
 
 ### Context
 Mister Ed addresses critical challenges faced by EDs, aligning with healthcare goals to enhance accessibility, efficiency, and patient satisfaction. The software architecture supports:
-- Integration with existing healthcare systems (e.g., EHRs).
+- Integration with existing healthcare systems.
 - Scalability to handle varying patient volumes.
 - Reliability to ensure uninterrupted service delivery.
 
