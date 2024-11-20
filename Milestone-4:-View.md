@@ -282,7 +282,7 @@ The application supports several points of variability and configuration to acco
 ### Runtime View
 
 - **Relation**: The Module View relates to the Runtime View by defining the components that interact during execution.
-![image](https://github.com/user-attachments/assets/d14512cc-b567-490d-9a1c-8470accdc4dc)
+![nLR1RXit4BtpAmO-sGStzm8E8jj9Mg1EDbeblHG8AEv4cePBRack7VrzPxchSAaIa988pKLO3jzx96VUa7hXWtIXRxK853J2iZU1MeGFX4zmJtBZP0lNi7ByYI1D0ukkisH2YoR0hRMVoMoWSbQXzq985Qo3IWRYQI4wrYP5dMJinP-uXbjddpow2v1-_vs3blY8pkEW-6Ntbxbyio7pvI](https://github.com/user-attachments/assets/0680e223-5bf1-4cb7-8fdf-2c4cd054c688)
 
 ### Context View
 
