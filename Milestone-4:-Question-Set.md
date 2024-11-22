@@ -28,19 +28,7 @@ Here is a selection of proper questions based on the provided question sets, tai
 
 ---
 
-### **3. QA/Testers**
-- **Purpose**: Verify if the architecture is testable and supports quality assurance efforts.
-  
-#### Questions:
-1. Does the AD specify testable quality attributes (e.g., performance, scalability)?
-2. Can you identify the test criteria for each architectural component?
-3. Are testing approaches and obligations for integration and system testing clearly outlined?
-4. Are there provisions for automated testing in the architecture?
-5. Does the architecture support traceability between requirements and test cases?
-
----
-
-### **4. Business Managers**
+### **3. Business Managers**
 - **Purpose**: Ensure the architecture aligns with business goals and supports organizational objectives.
   
 #### Questions:
@@ -52,7 +40,7 @@ Here is a selection of proper questions based on the provided question sets, tai
 
 ---
 
-### **5. Security Analysts**
+### **4. Analysts**
 - **Purpose**: Assess the architecture for potential vulnerabilities and ensure robust security measures.
   
 #### Questions:
@@ -64,31 +52,7 @@ Here is a selection of proper questions based on the provided question sets, tai
 
 ---
 
-### **6. UX/UI Designers**
-- **Purpose**: Confirm that the architecture supports the desired user experience.
-  
-#### Questions:
-1. Does the architecture enable a seamless user workflow?
-2. Are accessibility standards (e.g., WCAG) considered in the design?
-3. Does the architecture support the flexibility to adapt the UI for different user needs?
-4. Are the interactions between the front-end and back-end components well-defined?
-5. Can the architecture handle dynamic updates to the user interface?
-
----
-
-### **7. System Administrators**
-- **Purpose**: Validate deployment strategies and operational requirements.
-  
-#### Questions:
-1. Is the deployment process clearly documented in the AD?
-2. Does the architecture support scalability and fault tolerance?
-3. Are the hardware and software infrastructure requirements well-defined?
-4. Are runtime dependencies between system components explicitly stated?
-5. Is there a rollback or recovery mechanism for failed deployments?
-
----
-
-### **8. Acquirers and Analysts**
+### **5. Acquirers and Analysts**
 - **Purpose**: Ensure the architecture meets contractual and analytical requirements.
   
 #### Questions:
@@ -100,14 +64,3 @@ Here is a selection of proper questions based on the provided question sets, tai
 
 ---
 
-### **9. All Stakeholders**
-- **Purpose**: Verify the inclusiveness and usability of the architecture documentation.
-  
-#### Questions:
-1. Are all stakeholders' roles and concerns listed in the AD?
-2. Are concerns prioritized and addressed adequately in the documentation?
-3. Does the architecture support the stakeholders’ ability to perform their roles effectively?
-4. Are inconsistencies between views documented and resolved?
-5. Is the AD easy to navigate and comprehend for all stakeholders?
-
----
