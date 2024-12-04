@@ -1,3 +1,4 @@
+# Question Set
 <table>
   <!-- First three rows with all columns merged -->
   <tr>
@@ -121,5 +122,57 @@
   <!-- Final advice row -->
   <tr>
     <td colspan="4">5. Advice: Focus on ASRs and alignment with stakeholder needs across all groups.</td>
+  </tr>
+</table>
+
+# Review 1
+<table border="1" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th>Question</th>
+    <th>Answer</th>
+  </tr>
+  <tr>
+    <td>Can you determine a test approach for the set of implementation units?</td>
+    <td>Yes, by implementing unit tests for each component.</td>
+  </tr>
+  <tr>
+    <td>Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?</td>
+    <td>Yes, with continuous monitoring with a system heartbeat status.</td>
+  </tr>
+  <tr>
+    <td>Can you tell how solid each decision is?</td>
+    <td>The scope of the project is well-organized and concise. The decisions made aren't elaborate, but they make sense. Monitoring systems such as heartbeat helps with troubleshooting the system for errors and faults.</td>
+  </tr>
+  <tr>
+    <td>Can you tell what needs to change as the result of entering a new cycle?</td>
+    <td>Each component is well documented and they're able to be incrementally developed throughout multiple sprints.</td>
+  </tr>
+  <tr>
+    <td>Do you understand how conformance to the AD will be determined?</td>
+    <td>Nah.</td>
+  </tr>
+  <tr>
+    <td>Can you determine which units can be cost-effectively tested in isolation?</td>
+    <td>Yes. For instance, the triage submissions, patients interacting with hotline nurses, and the hospital locator can be tested in isolation.</td>
+  </tr>
+  <tr>
+    <td>For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it?</td>
+    <td>A computer, a server, a backup server.</td>
+  </tr>
+  <tr>
+    <td>For each unit, can you determine what constitutes test success criteria?</td>
+    <td>The triage ticket has successfully been delivered to the nurse; when the patient and hotline nurse are functionally able to communicate through the application.</td>
+  </tr>
+  <tr>
+    <td>Can you test the system as a whole?</td>
+    <td>Partially, the application testing off of different scenarios of what is currently realized.</td>
+  </tr>
+  <tr>
+    <td>Can you identify open, partially resolved, or unresolved issues in the AD?</td>
+    <td>Yes, I can't fully understand the triage functionality based off of the AD. The GUI is partially resolved - still a work in progress.</td>
+  </tr>
+  <tr>
+    <td>Can you determine what is likely to change and how it impacts your design?</td>
+    <td>Yes, the heartbeat monitoring has the potential to change. Also, the backup server may be obsoleted, as it seems unnecessary.</td>
   </tr>
 </table>
