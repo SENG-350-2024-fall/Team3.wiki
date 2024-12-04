@@ -18,7 +18,7 @@
     <td>4b. Expected Answers</td>
     <td>4c. Criticality</td>
   </tr>
-  
+ 
   <!-- Questions for Architects -->
   <tr>
     <td>
@@ -100,22 +100,26 @@
     </td>
   </tr>
   
-  <!-- Questions for Acquirers -->
+  <!-- Questions for All Stakeholders-->
   <tr>
     <td>
-      1. Is the relationship between ASRs and business goals documented and traceable?  
-      <br><br> 2. Does the architecture provide adequate information for procurement decisions?  
-      <br><br> 3. Are all concerns addressed by at least one viewpoint or model?  
-      <br><br> 4. Are the costs and benefits of key architectural decisions documented?  
-      <br><br> 5. Is the AD complete and sufficient for analysis purposes?  
+      1. Are all stakeholders' roles and concerns listed in the AD? 
+      <br><br> 2. Are concerns prioritized and addressed adequately in the documentation?  
+      <br><br> 3. Does the architecture support the stakeholders’ ability to perform their roles effectively?
+      <br><br> 4. Is there a rationale for key architectural decisions, and are these tied to ASRs?  
+      <br><br> 5. Is the AD easy to navigate and comprehend for all stakeholders?   
     </td>
-    <td>Acquirers</td>
+    <td>All Stakeholders</td>
     <td>
-      1. ASRs and goals are traceable.  
-      <br><br> 2. Procurement information is adequate.  
-      <br><br> 3. Concerns are addressed comprehensively.  
-      <br><br> 4. Costs and benefits are documented.  
-      <br><br> 5. AD is complete and sufficient.  
+      1. Yes, all roles and concerns are listed.
+      <br><br> 
+      2. Yes, concerns are prioritized and addressed.
+      <br><br> 
+      3. Yes, the architecture supports stakeholder roles.
+      <br><br> 
+      4. Yes, decisions are tied to ASRs with rationale.
+      <br><br> 
+      5. Yes, the AD is easy to navigate and understand.
     </td>
   </tr>
   
@@ -125,8 +129,9 @@
   </tr>
 </table>
 
+
 # Review 1
-<table border="1" style="border-collapse: collapse; width: 100%;">
+<table>
   <tr>
     <th colspan="2">Architects</th>
   </tr>
