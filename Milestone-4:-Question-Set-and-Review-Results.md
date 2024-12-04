@@ -129,8 +129,94 @@
   </tr>
 </table>
 
-
 # Review 1
+<table>
+  <tr>
+    <th colspan="2">Architects</th>
+  </tr>
+  <tr>
+    <td>Are specific architecturally significant requirements (ASRs) identified and clear?</td>
+    <td>The ASRs are mentioned, but they could be more explicit and defined in the document.</td>
+  </tr>
+  <tr>
+    <td>Are ASRs prioritized and mapped to business goals?</td>
+    <td>Business goals are stated, but there is no clear mapping to ASRs.</td>
+  </tr>
+  <tr>
+    <td>Are the viewpoints and models used appropriate for capturing ASRs?</td>
+    <td>Yes, the viewpoints and models seem appropriate, following standard templates.</td>
+  </tr>
+  <tr>
+    <td>4a. Is there a rationale for key architectural decisions, and are these tied to ASRs?</td>
+    <td>The rationale for decisions is provided, but the connection to ASRs is not always clear.</td>
+  </tr>
+  <tr>
+    <td>4b. Are these decisions tied to ASRs?</td>
+    <td>The architectural decisions are not explicitly linked to ASRs, but they appear to address them in a general sense.</td>
+  </tr>
+  <tr>
+    <td>Are the trade-offs between competing architectural decisions documented?</td>
+    <td>The document mentions some trade-offs, but a deeper analysis of competing decisions is lacking.</td>
+  </tr>
+  <tr>
+    <td>Are dependencies between components or modules well-defined?</td>
+    <td>Yes, the dependencies are clearly defined in the system diagrams.</td>
+  </tr>
+  <tr>
+    <td>Is the documentation sufficient for developers to implement the architecture?</td>
+    <td>The documentation provides a high-level overview, but more detailed implementation guidelines are needed.</td>
+  </tr>
+
+  <tr>
+    <th colspan="2">Developers</th>
+  </tr>
+  <tr>
+    <td>Can you identify the complete set of implementation units?</td>
+    <td>Yes, the implementation units are clearly identified at a high level.</td>
+  </tr>
+  <tr>
+    <td>Can you determine which units can be developed in parallel?</td>
+    <td>Yes, based on the runtime and allocation views, parallel development seems feasible.</td>
+  </tr>
+  <tr>
+    <td>Are dependencies between implementation units clearly defined?</td>
+    <td>Yes, dependencies are well-documented in the diagrams and descriptions.</td>
+  </tr>
+  <tr>
+    <td>Are the architectural constraints (e.g., patterns, styles, or principles) well-documented?</td>
+    <td>Yes, the architectural constraints are detailed in the design section of the document.</td>
+  </tr>
+  <tr>
+    <td>Is the architecture designed to support modular development and integration?</td>
+    <td>Yes, the architecture is well-structured for modularity and integration.</td>
+  </tr>
+
+  <tr>
+    <th colspan="2">All Stakeholders</th>
+  </tr>
+  <tr>
+    <td>Are all stakeholders' roles and concerns listed in the AD?</td>
+    <td>Yes, all roles and concerns are listed, but the concerns could be more detailed.</td>
+  </tr>
+  <tr>
+    <td>Are concerns prioritized and addressed adequately in the documentation?</td>
+    <td>The documentation addresses concerns, but prioritization could be more explicit.</td>
+  </tr>
+  <tr>
+    <td>Does the architecture support the stakeholders’ ability to perform their roles effectively?</td>
+    <td>Yes, the architecture supports most roles effectively, but more developer-centric details would improve the document.</td>
+  </tr>
+  <tr>
+    <td>Are inconsistencies between views documented and resolved?</td>
+    <td>There don’t seem to be any inconsistencies between views.</td>
+  </tr>
+  <tr>
+    <td>Is the AD easy to navigate and comprehend for all stakeholders?</td>
+    <td>Yes, the AD is well-structured and easy to follow for all stakeholders.</td>
+  </tr>
+</table>
+
+# Review 2
 <table>
   <tr>
     <th colspan="2">Architects</th>
