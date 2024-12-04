@@ -18,67 +18,108 @@
     <td>4c. Criticality</td>
   </tr>
   
-  <!-- Next rows with question details -->
+  <!-- Questions for Architects -->
   <tr>
     <td>
       1. Are specific architecturally significant requirements (ASRs) identified and clear?  
       <br><br> 2. Are ASRs prioritized and mapped to business goals?  
       <br><br> 3. Are the viewpoints and models used appropriate for capturing ASRs?  
+      <br><br> 4. Is there a rationale for key architectural decisions, and are these tied to ASRs?  
+      <br><br> 5. Are the trade-offs between competing architectural decisions documented?  
+      <br><br> 6. Are dependencies between components or modules well-defined?  
+      <br><br> 7. Is the documentation sufficient for developers to implement the architecture?  
     </td>
     <td>Architects</td>
     <td>
       1. Yes, ASRs are identified and documented.  
-      <br><br> 2. Clear prioritization and mapping to goals.  
-      <br><br> 3. Viewpoints/models align with ASRs.  
+      <br><br> 2. ASRs are clearly prioritized.  
+      <br><br> 3. Models are appropriate and sufficient.  
+      <br><br> 4. Decisions are tied to ASRs.  
+      <br><br> 5. Trade-offs are documented.  
+      <br><br> 6. Dependencies are clearly defined.  
+      <br><br> 7. Documentation meets developer needs.  
     </td>
     <td rowspan="5">High</td>
   </tr>
+  
+  <!-- Questions for Developers -->
   <tr>
     <td>
       1. Can you identify the complete set of implementation units?  
       <br><br> 2. Can you determine which units can be developed in parallel?  
+      <br><br> 3. Are dependencies between implementation units clearly defined?  
+      <br><br> 4. Are the architectural constraints (e.g., patterns, styles, or principles) well-documented?  
+      <br><br> 5. Is the architecture designed to support modular development and integration?  
     </td>
     <td>Developers</td>
     <td>
-      1. Implementation units are fully identified.  
-      <br><br> 2. Parallel development opportunities exist.  
+      1. All implementation units are identified.  
+      <br><br> 2. Parallel development is feasible.  
+      <br><br> 3. Dependencies are clearly defined.  
+      <br><br> 4. Constraints are well-documented.  
+      <br><br> 5. Modular development is supported.  
     </td>
   </tr>
+  
+  <!-- Questions for Business Managers -->
   <tr>
     <td>
       1. Are the business goals and their corresponding ASRs clearly documented?  
-      <br><br> 2. Is there traceability from business goals to technical decisions?  
+      <br><br> 2. Is there traceability from business goals to technical decisions and risks?  
+      <br><br> 3. How does the architecture mitigate identified risks to business objectives?  
+      <br><br> 4. Does the architecture support scalability for future business growth?  
+      <br><br> 5. Are the long-term costs of maintaining and evolving the architecture estimated?  
     </td>
     <td>Business Managers</td>
     <td>
-      1. Goals and ASRs are well-documented.  
-      <br><br> 2. Technical decisions are traceable to goals.  
+      1. Goals and ASRs are documented.  
+      <br><br> 2. Traceability exists.  
+      <br><br> 3. Risks are mitigated effectively.  
+      <br><br> 4. Architecture supports scalability.  
+      <br><br> 5. Costs are estimated.  
     </td>
   </tr>
+  
+  <!-- Questions for Analysts -->
   <tr>
     <td>
       1. How does the architecture handle user authentication and authorization?  
-      <br><br> 2. Are data protection mechanisms in place?  
+      <br><br> 2. Are data protection mechanisms (e.g., encryption, secure storage) in place?  
+      <br><br> 3. Are common vulnerabilities (e.g., SQL injection, XSS) addressed?  
+      <br><br> 4. Is there documentation for security testing procedures?  
+      <br><br> 5. Are there contingency plans for data breaches or system failures?  
     </td>
     <td>Analysts</td>
     <td>
-      1. Robust authentication and authorization mechanisms exist.  
-      <br><br> 2. Data protection measures are adequate.  
+      1. Robust authentication is implemented.  
+      <br><br> 2. Data protection measures are in place.  
+      <br><br> 3. Vulnerabilities are addressed.  
+      <br><br> 4. Security testing is documented.  
+      <br><br> 5. Contingency plans exist.  
     </td>
   </tr>
+  
+  <!-- Questions for Acquirers -->
   <tr>
     <td>
-      1. Is the relationship between ASRs and business goals documented?  
-      <br><br> 2. Are the costs and benefits of architectural decisions documented?  
+      1. Is the relationship between ASRs and business goals documented and traceable?  
+      <br><br> 2. Does the architecture provide adequate information for procurement decisions?  
+      <br><br> 3. Are all concerns addressed by at least one viewpoint or model?  
+      <br><br> 4. Are the costs and benefits of key architectural decisions documented?  
+      <br><br> 5. Is the AD complete and sufficient for analysis purposes?  
     </td>
     <td>Acquirers</td>
     <td>
       1. ASRs and goals are traceable.  
-      <br><br> 2. Costs and benefits are fully evaluated.  
+      <br><br> 2. Procurement information is adequate.  
+      <br><br> 3. Concerns are addressed comprehensively.  
+      <br><br> 4. Costs and benefits are documented.  
+      <br><br> 5. AD is complete and sufficient.  
     </td>
   </tr>
   
+  <!-- Final advice row -->
   <tr>
-    <td colspan="4">5. Advice: Focus on addressing ASRs and maintaining alignment with business goals across all stakeholders.</td>
+    <td colspan="4">5. Advice: Focus on ASRs and alignment with stakeholder needs across all groups.</td>
   </tr>
 </table>
