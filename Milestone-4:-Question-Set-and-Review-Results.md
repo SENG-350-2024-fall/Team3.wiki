@@ -128,51 +128,89 @@
 # Review 1
 <table border="1" style="border-collapse: collapse; width: 100%;">
   <tr>
-    <th>Question</th>
-    <th>Answer</th>
+    <th colspan="2">Architects</th>
   </tr>
   <tr>
-    <td>Can you determine a test approach for the set of implementation units?</td>
-    <td>Yes, by implementing unit tests for each component.</td>
+    <td>Are specific architecturally significant requirements (ASRs) identified and clear?</td>
+    <td>The ASRs are implied by the implementation of the system. But, the ASRs are not clearly identified.</td>
   </tr>
   <tr>
-    <td>Can you determine approaches for error handling, resource management, human-computer interaction, data management and persistence, variation and variability (e.g., across a product line or evolution over time), etc.?</td>
-    <td>Yes, with continuous monitoring with a system heartbeat status.</td>
+    <td>Are ASRs prioritized and mapped to business goals?</td>
+    <td>Business goals are not clearly identified.</td>
   </tr>
   <tr>
-    <td>Can you tell how solid each decision is?</td>
-    <td>The scope of the project is well-organized and concise. The decisions made aren't elaborate, but they make sense. Monitoring systems such as heartbeat helps with troubleshooting the system for errors and faults.</td>
+    <td>Are the viewpoints and models used appropriate for capturing ASRs?</td>
+    <td>Yes, the SAD follows the robust template from Carnegie Mellon University SENG.</td>
   </tr>
   <tr>
-    <td>Can you tell what needs to change as the result of entering a new cycle?</td>
-    <td>Each component is well documented and they're able to be incrementally developed throughout multiple sprints.</td>
+    <td>4a. Is there a rationale for key architectural decisions, and are these tied to ASRs?</td>
+    <td>Yes, the decisions for including availability tactics and design patterns are detailed in the architectural approaches section.</td>
   </tr>
   <tr>
-    <td>Do you understand how conformance to the AD will be determined?</td>
-    <td>Nah.</td>
+    <td>4b. Are these decisions tied to ASRs?</td>
+    <td>These decisions are not explicitly tied to ASRs as the ASRs are not clearly identified. But one can derive the ASRs from these decisions.</td>
   </tr>
   <tr>
-    <td>Can you determine which units can be cost-effectively tested in isolation?</td>
-    <td>Yes. For instance, the triage submissions, patients interacting with hotline nurses, and the hospital locator can be tested in isolation.</td>
+    <td>Are the trade-offs between competing architectural decisions documented?</td>
+    <td>The implemented architectural decisions did not compete with each other and are best suited to support the system.</td>
   </tr>
   <tr>
-    <td>For each unit, can you determine what is needed (e.g., data, special hardware, other units) to test it?</td>
-    <td>A computer, a server, a backup server.</td>
+    <td>Are dependencies between components or modules well-defined?</td>
+    <td>Yes in the runtime and allocation views.</td>
   </tr>
   <tr>
-    <td>For each unit, can you determine what constitutes test success criteria?</td>
-    <td>The triage ticket has successfully been delivered to the nurse; when the patient and hotline nurse are functionally able to communicate through the application.</td>
+    <td>Is the documentation sufficient for developers to implement the architecture?</td>
+    <td>I don't know, I've never had to implement software from documentation.</td>
+  </tr>
+
+  <tr>
+    <th colspan="2">Developers</th>
   </tr>
   <tr>
-    <td>Can you test the system as a whole?</td>
-    <td>Partially, the application testing off of different scenarios of what is currently realized.</td>
+    <td>Can you identify the complete set of implementation units?</td>
+    <td>On a high level, yes, but not on a very in-depth level.</td>
   </tr>
   <tr>
-    <td>Can you identify open, partially resolved, or unresolved issues in the AD?</td>
-    <td>Yes, I can't fully understand the triage functionality based off of the AD. The GUI is partially resolved - still a work in progress.</td>
+    <td>Can you determine which units can be developed in parallel?</td>
+    <td>Yes in the runtime and allocation views.</td>
   </tr>
   <tr>
-    <td>Can you determine what is likely to change and how it impacts your design?</td>
-    <td>Yes, the heartbeat monitoring has the potential to change. Also, the backup server may be obsoleted, as it seems unnecessary.</td>
+    <td>Are dependencies between implementation units clearly defined?</td>
+    <td>Yes in the runtime and allocation views.</td>
+  </tr>
+  <tr>
+    <td>Are the architectural constraints (e.g., patterns, styles, or principles) well-documented?</td>
+    <td>Yes in the roadmap.</td>
+  </tr>
+  <tr>
+    <td>Is the architecture designed to support modular development and integration?</td>
+    <td>Yes.</td>
+  </tr>
+
+  <tr>
+    <th colspan="2">All Stakeholders</th>
+  </tr>
+  <tr>
+    <td>Are all stakeholders' roles and concerns listed in the AD?</td>
+    <td>Yes, in the question set section.</td>
+  </tr>
+  <tr>
+    <td>Are concerns prioritized and addressed adequately in the documentation?</td>
+    <td>Yes, the SAD follows the robust template from Carnegie Mellon University SENG.</td>
+  </tr>
+  <tr>
+    <td>Does the architecture support the stakeholders’ ability to perform their roles effectively?</td>
+    <td>
+      In the case of the architecture analyst stakeholder role, yes.  
+      In the case of the developer role, I think more low-level documentation is needed.
+    </td>
+  </tr>
+  <tr>
+    <td>Are inconsistencies between views documented and resolved?</td>
+    <td>Did not see any inconsistencies.</td>
+  </tr>
+  <tr>
+    <td>Is the AD easy to navigate and comprehend for all stakeholders?</td>
+    <td>Yes.</td>
   </tr>
 </table>
