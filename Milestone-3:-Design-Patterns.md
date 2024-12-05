@@ -14,6 +14,6 @@ The FV Pattern provides a way to handle forms in a more structured way. It allow
 
 The Strategy Pattern is used to abstract and encapsulate algorithms into a group that executes a particular algorithm during runtime. This pattern allows the program to select the necessary algorithm for specific cases in our code. This design pattern is implemented in the triage.html javascript, where we encapsulate the algorithms for selecting the set of triage questions that need to be asked based on previous question responses. During runtime, a particular algorithm is selected based on the user input.   
 
-6. Factory Pattern
+5. Factory Pattern
 
 The Factory Pattern provides a way to create objects without specifying the exact class of the object being created. This way this object's class can vary based on certain behaviors or conditions. We've implemented this design pattern in factories.py and utilized it in forms.py for the user creation functionality. In factories.py, we've created a user factory to create different types of users. Currently, the only type of user that can be created is the patient, but additional users such as admins, nurses and paramedics can be easily implemented when the database supports those types of users. We utilize this factory class in the SignupForm in forms.py. 
