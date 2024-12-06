@@ -52,5 +52,3 @@ Lastly, in this diagram we brought back the Scheduler, but changed Shift, or app
 
 ![Capture](https://github.com/user-attachments/assets/b5994ff5-aab3-42f7-a236-3047d0db2e42)
 
-
-
