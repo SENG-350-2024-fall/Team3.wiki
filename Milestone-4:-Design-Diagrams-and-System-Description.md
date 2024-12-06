@@ -20,7 +20,7 @@
 
 # Updated Description:
 
-The **Mister Ed** application is designed to enhance the efficiency and accessibility of Emergency Departments by streamlining the patient intake and triage process. As EDs often face overcrowding and long wait times, **Mister Ed** serves as a tool for patients, to connect with and be assessed by healthcare professionals effectively. By the use of a virtual triage and knowledge of the current load EDs in their area, the system will assess the symptoms of patients who may require medical assistance at a nearby ED, and recommend the best course of action for each individual case - for instance, to attend the ED, attend a clinic, at home treatment, etc. This way, the patients who require immediate medical assistance can be given priority among others, and consequently, lines and wait times will significantly decrease. By using virtual triages, the application not only improves operational efficiency but also elevates the overall patient experience in emergency healthcare settings.
+The **Mister Ed** application is designed to enhance the efficiency and accessibility of Emergency Departments by streamlining the patient intake and triage process. As EDs often face overcrowding and long wait times, **Mister Ed** serves as a tool for both patients and healthcare providers, to manage healthcare needs more effectively. By the use of a virtual triage and knowledge of the current load EDs in their area, the system will assess the symptoms of patients who may require medical assistance at a nearby ED, and recommend the best course of action for each individual case - for instance, to attend the ED, attend a clinic, at home treatment, etc. This way, the patients who require immediate medical assistance can be given priority among others, and consequently, lines and wait times will significantly decrease. The **Mister Ed** system can also be interfaced by the healthcare workers at each respective ED. By using virtual triages, the application not only improves operational efficiency but also elevates the overall patient experience in emergency healthcare settings.
 
 # Old one:
 
@@ -28,7 +28,7 @@ The **Mister Ed** application is designed to enhance the efficiency and accessib
 
 # Reasons for change:
 
-Our team has made the decision to not implement the healthcare provider interface because the time frame was not enough to build that part as well. After all, its complexity was similar to the one of the patient (checking the patient's symptoms, monitoring their condition). Therefore, we prioritized our time and resources for the user side over the rest because we considered the patient side to be more important.
+Our team has made the decision to not implement the features of checking the patient's symptoms, and monitoring their condition from the Doctor/Nurse interface because the time frame was not enough to build that part as well. After all, they were complex requirements. Therefore, we prioritized our time and resources for the user side over the rest because we considered the patient side to be more important.
 
 # Updated Diagrams:
 
