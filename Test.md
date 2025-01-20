@@ -39,32 +39,32 @@ Finding a place to rent as well as whom to rent with, is a challenge that many U
 
 ## 2.0 Project Objectives
 
-### 2.1 Business Objectives
+#### 2.1 Business Objectives
 
-#### 2.1.1 Enable students at UVic to find rental listings in a centralized application with AI
+##### 2.1.1 Enable students at UVic to find rental listings in a centralized application with AI
 Students should be able to have a single resource that facilitates and displays all relevant rental listings across multiple rental listing platforms. AI should recommend rental listings that conform to their particular living requirements such as the number of bedrooms and bathrooms, price, and type of housing.
 
-#### 2.1.2 Facilitate the process of matching roommates for students at UVic with AI
+##### 2.1.2 Facilitate the process of matching roommates for students at UVic with AI
 UVic students should be able to discover and communicate with potential roommate prospects seamlessly within a central application by recommending them to other seeking roommates. AI should internally formulate roommate matches by learning specific user preferences such as their desired location and living standards and match them with users that share similar preferences.
 
-#### 2.1.3 The application efficiently and accurately lists scraped postings
+##### 2.1.3 The application efficiently and accurately lists scraped postings
 The application should be able to successfully collect the rental listings from most relevant rental resources and display them to the users with accuracy.
 
-#### 2.1.4 Provide a user-friendly interface for students to search/browse for listings
+##### 2.1.4 Provide a user-friendly interface for students to search/browse for listings
 The application should provide an intuitive and easy-to-use interface that allows users/students to search, view, and apply for available listings in a centralized location.
 
-### 2.2 Success Metrics
+#### 2.2 Success Metrics
 
-#### 2.2.1 Enable students at UVic to find rental listings in a centralized application with AI
+##### 2.2.1 Enable students at UVic to find rental listings in a centralized application with AI
 The application becomes the primary choice of the students moving to Victoria. 50% or more of the newcomers to Victoria use this application as their first choice when looking for accommodation.
 
-#### 2.2.2 Facilitate the process of matching roommates for students at UVic with AI
+##### 2.2.2 Facilitate the process of matching roommates for students at UVic with AI
 The application is able to match users with a roommate 60% or more of the time.
 
-#### 2.2.3 The application efficiently and accurately lists scraped postings
+##### 2.2.3 The application efficiently and accurately lists scraped postings
 The showcased postings are 90% or more accurate than the original listing.
 
-#### 2.2.4 Provide a user-friendly interface for students to search/browse for listings
+##### 2.2.4 Provide a user-friendly interface for students to search/browse for listings
 Retention of new users at least at a rate of 60%. The user satisfaction in the reviews regarding the user interface is maintained at a rating of 4.2 or higher.
 
 ---
@@ -73,13 +73,13 @@ Retention of new users at least at a rate of 60%. The user satisfaction in the r
 
 Currently, the client organization does not have an internal system specifically designed for rental listings or roommate matching. With the exception of the dedicated UVic student housing, UVic does not provide an extensive application as such. The end users rely on various third-party platforms which are not tailored to their exact needs. These platforms include but are not limited to:
 
-### 3.1 Roommate finding applications
+#### 3.1 Roommate finding applications
 Roomie, Roomster, and Spareroom are popular for roommate matching but are not designed to keep university students as a priority in mind. They lack AI-driven features and do not interact with rental listings.
 
-### 3.2 Accommodation finding applications
+#### 3.2 Accommodation finding applications
 Platforms like Facebook Marketplace, Kijiji, and Craigslist are widely used for rental searches. However, these platforms are general purpose and are not specialized for student housing, making it difficult for students to find listings based on their specific needs, for example, proximity to campus.
 
-### 3.3 Third-party platform(s) and the current system(s) approach
+#### 3.3 Third-party platform(s) and the current system(s) approach
 The key issues with the third-party systems are fragmentation, inefficiencies, and a lack of centralization. Students must use multiple platforms to find both rental listings and potential roommates, which is time-consuming.  
 Additionally, no system personalizes search results or offers roommate matching tailored to student preferences.  
 The new proposed system aims to solve these problems by aggregating listings, offering AI-driven filters, and providing a centralized, student-focused platform that streamlines the search for both housing and roommates.
@@ -112,22 +112,22 @@ This interaction is going to be used to ensure the renter is able to find a rent
 
 The following constraints are important for timely updates, data accuracy, and an intuitive interface to enhance the overall user experience.
 
-### 6.1 Remove Listings
+#### 6.1 Remove Listings
 Users must not be able to see the listing that is removed from the original website or once rented.
 
-### 6.2 Status Update
+#### 6.2 Status Update
 The renter should be able to update the status to states such as available, or pending.
 
-### 6.3 Profile Privacy
+#### 6.3 Profile Privacy
 The privacy of both the tenant and renter must be maintained while the user browses the listings.
 
-### 6.4 Localization
+#### 6.4 Localization
 Supporting the multi-language interfaces and location-specific rental preferences.
 
-### 6.5 Timeliness of Data
+#### 6.5 Timeliness of Data
 Rental data needs to be up to date. Delays can lead to users interacting with expired or inaccurate listings.
 
-### 6.6 User Interface Complexity
+#### 6.6 User Interface Complexity
 Balancing comprehensive filtering options with a user-friendly design is critical, so listings are easy to browse and compare.
 
 ---
@@ -160,7 +160,7 @@ Rentify Company consists of nine motivated individuals who can be contacted at t
 - **Taqdeer Kaur Sandhu** - taqdeer.san@gmail.com - Writer (section 3), Editor  
 - **Sunpreet Singh** - sunpreetsingh1@uvic.ca - Writer, Editor  
 - **Samuel Jones** - samuelahjones@uvic.ca - Writer, Editor  
-- **Grygorii Karachevtsev** - gregory.karachevtsev@gmail.com - Writer (sections 1, 2, 9) Editor  
+- **Grygorii Karachevtsev** - gregory.karachevtsev@gmail.com - Writer (sections 1, 2, 9), Editor  
 
 ---
 
@@ -171,37 +171,32 @@ In this section, reflect on the differences between AI-generated content and the
 1. **List all the ways that your team used generative AI in this deliverable. Please be specific. (E.g. to identify key stakeholders).**  
    - AI was used to help identify some of the key stakeholders in this project  
    - AI was used to help identify important terms to use in the Glossary  
-
+<br>
 2. **Which AI model(s) did you use? (E.g. ChatGPT 4o)**  
    - We used ChatGPT 4o and o1 models.  
-
+<br>
 3. **What similarities and differences did you notice between your content and the content generated by AI? Please give examples from your RFP.**  
-   - The AI-generated RFP and our team’s RFP share common goals, such as centralizing rental listings and offering roommate matching for UVic students. However, the AI’s version is more high-level, while our RFP provides specific success metrics and clearer details on how AI should match roommates based on user preferences. The AI also focused on general goals, while we included measurable targets like user retention and listing accuracy.
-
+   - The AI-generated RFP and our team’s RFP share common goals, such as centralizing rental listings and offering roommate matching for UVic students. However, the AI’s version is more high-level, while our RFP provides specific success metrics and clearer details on how AI should match roommates based on user preferences. The AI also focused on general goals, while we included measurable targets like user retention and listing accuracy.  
+<br>
 4. **What aspects of the AI-generated artifact surprised you or that you hadn't considered? Provide examples from your RFP.**  
    - The AI’s emphasis on engagement metrics, such as session duration and interactions with AI-powered features, was surprising as we hadn’t considered these in detail. Additionally, the suggestion to integrate payment systems was unexpected but might be useful for future iterations.
-
+<br>
 5. **What are some areas where AI did not help you in writing your RFP? Be specific about those areas.**  
    - Sometimes, AI provided excessive information that we thought would overcomplicate our scope and project rather than help it. For example, when listing the end users, AI included tertiary users such as
-
+<br>
 6. **What did you do when AI’s content differed from your own content? How did you decide what content to keep? Give examples of the differences here.**  
    - When the AI’s content didn’t align with ours, we focused on our more specific approach, especially regarding AI features and success metrics. For instance, the AI was unclear about how roommate matching should function, so we included our detailed description of matching based on preferences like location and living standards.
-
+<br>
 7. **How confident were you in generative AI’s output?**  
    - We felt confident in the AI’s ability to provide structured content and generate general goals, but less confident when it came to details like AI features or success metrics. The AI’s high-level approach required further refinement to meet our specific needs.
-
+<br>
 8. **In your observations, what made prompts effective, and what made prompts ineffective? How did you decide that a prompt was effective, or not? Please give examples of your prompts for both good and bad prompts and your perceived good and bad responses from the AI model.**  
-   - Effective prompts were specific, like asking for measurable success metrics for AI features. Ineffective prompts, such as “Describe the platform’s features,” led to vague responses. Clearer instructions helped the AI focus on providing more detailed, actionable content.
-
-
+   - Effective prompts were specific, like asking for measurable success metrics for AI features. Ineffective prompts, such as “Describe the platform’s features,” led to vague responses. Clearer instructions helped the AI focus on providing more detailed, actionable content. <br> 
    **Bad prompt example - section 5**  
-   *“We are a client org writing a rfp. the RFP is for a website that integrates AI and looks through multiple different websites like fb marketplace, craigslist, and rental websites. The goal of our website is to make student rental search easier, and all in one place. in the RFP, we want to list known Interactions with Systems Outside the Client Organization”*  
-
-   When given the above prompt to ChatGPT, it resulted in irrelevant suggestions, such as payment systems and machine learning algorithms, which were outside the scope of our project. It also went unnecessarily deep into technical details, causing confusion. To get a more focused response, we should clearly instruct GPT to provide only the information we need, avoiding unrelated or excessive details.
-
-
+   _“We are a client org writing a rfp. the RFP is for a website that integrates AI and looks through multiple different websites like fb marketplace, craigslist, and rental websites. The goal of our website is to make student rental search easier, and all in one place. in the RFP, we want to list known Interactions with Systems Outside the Client Organization”_  <br>
+   When given the above prompt to ChatGPT, it resulted in irrelevant suggestions, such as payment systems and machine learning algorithms, which were outside the scope of our project. It also went unnecessarily deep into technical details, causing confusion. To get a more focused response, we should clearly instruct GPT to provide only the information we need, avoiding unrelated or excessive details.<br>
    **Good prompt example - section 1:**  
-   *“We are developing a Request for proposal for a website/project that has been drafted as follows:  
+   _“We are developing a Request for proposal for a website/project that has been drafted as follows:  
    Hard to find places to live near campus and hard to find roommates if you’re moving here alone.  
    Use AI to cross-search to find and collect rental options  
    Input rental ideal preferences. Wants and don’t wants  
@@ -219,15 +214,14 @@ In this section, reflect on the differences between AI-generated content and the
    There is no real-time location tracking for trucks  
    Rerouting is done verbally instead of on a detailed map on a screen  
    Dangerous drivers are causing accidents on our site  
-   We hope to use the data retrieved to reroute trucks, identify slow and fast trucks and drivers, minimize wear on engines, minimize idle time, and minimize travel to load ratio to generally improve the efficiency of our on-site hauling operations.”*  
-
+   We hope to use the data retrieved to reroute trucks, identify slow and fast trucks and drivers, minimize wear on engines, minimize idle time, and minimize travel to load ratio to generally improve the efficiency of our on-site hauling operations.”_  <br>
    This prompt contained the initial project idea and provided an example of a project objectives section, thereby giving ChatGPT enough information to construct a well-structured project objectives section. Overall, the material that was generated was similar to our written project section.
-
+<br>
 9. **If you had to repeatedly prompt the AI model, why did you keep updating your prompt? What changes were you making to your prompts? How did you know when you were satisfied with the output? Give examples of conversations requiring repeated or changing prompts.**  
-   - We updated our prompts to refine the AI’s output, especially when it was too general. For example, we clarified the need for roommate matching to be based on specific criteria. We were satisfied when the responses were detailed and aligned with our project’s goals.
-
+   We updated our prompts to refine the AI’s output, especially when it was too general. For example, we clarified the need for roommate matching to be based on specific criteria. We were satisfied when the responses were detailed and aligned with our project’s goals.
+<br>
 10. **Did you perceive that the AI model gained and maintained contextual understanding during the conversation? E.g. did you keep having to remind the model of something introduced early on? What context did it remember and what context did it forget?**  
-    - The AI maintained context well for the core elements, like UVic students and centralizing listings. However, it occasionally needed reminders for more specific details. Sometimes AI would forget about the concepts we mentioned earlier.
+    The AI maintained context well for the core elements, like UVic students and centralizing listings. However, it occasionally needed reminders for more specific details. Sometimes AI would forget about the concepts we mentioned earlier.
 
 ---
 
@@ -247,8 +241,6 @@ A feature that helps students find suitable roommates based on shared living pre
 
 **Real-Time Updates**  
 Synchronizing with external websites to keep rental listings current and accurate.
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
 
 **User-friendly interface**  
 A software interface that is easy to use and navigate. It's designed to be intuitive so that users can accomplish their tasks with minimal effort.
