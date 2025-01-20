@@ -195,13 +195,13 @@ In this section, reflect on the differences between AI-generated content and the
 
 
    **Bad prompt example - section 5**  
-   “We are a client org writing a rfp. the RFP is for a website that integrates AI and looks through multiple different websites like fb marketplace, craigslist, and rental websites. The goal of our website is to make student rental search easier, and all in one place. in the RFP, we want to list known Interactions with Systems Outside the Client Organization”  
+   *“We are a client org writing a rfp. the RFP is for a website that integrates AI and looks through multiple different websites like fb marketplace, craigslist, and rental websites. The goal of our website is to make student rental search easier, and all in one place. in the RFP, we want to list known Interactions with Systems Outside the Client Organization”*  
 
    When given the above prompt to ChatGPT, it resulted in irrelevant suggestions, such as payment systems and machine learning algorithms, which were outside the scope of our project. It also went unnecessarily deep into technical details, causing confusion. To get a more focused response, we should clearly instruct GPT to provide only the information we need, avoiding unrelated or excessive details.
 
 
    **Good prompt example - section 1:**  
-   “We are developing a Request for proposal for a website/project that has been drafted as follows:  
+   *“We are developing a Request for proposal for a website/project that has been drafted as follows:  
    Hard to find places to live near campus and hard to find roommates if you’re moving here alone.  
    Use AI to cross-search to find and collect rental options  
    Input rental ideal preferences. Wants and don’t wants  
@@ -219,15 +219,15 @@ In this section, reflect on the differences between AI-generated content and the
    There is no real-time location tracking for trucks  
    Rerouting is done verbally instead of on a detailed map on a screen  
    Dangerous drivers are causing accidents on our site  
-   We hope to use the data retrieved to reroute trucks, identify slow and fast trucks and drivers, minimize wear on engines, minimize idle time, and minimize travel to load ratio to generally improve the efficiency of our on-site hauling operations.”  
+   We hope to use the data retrieved to reroute trucks, identify slow and fast trucks and drivers, minimize wear on engines, minimize idle time, and minimize travel to load ratio to generally improve the efficiency of our on-site hauling operations.”*  
 
    This prompt contained the initial project idea and provided an example of a project objectives section, thereby giving ChatGPT enough information to construct a well-structured project objectives section. Overall, the material that was generated was similar to our written project section.
 
 9. **If you had to repeatedly prompt the AI model, why did you keep updating your prompt? What changes were you making to your prompts? How did you know when you were satisfied with the output? Give examples of conversations requiring repeated or changing prompts.**  
-   We updated our prompts to refine the AI’s output, especially when it was too general. For example, we clarified the need for roommate matching to be based on specific criteria. We were satisfied when the responses were detailed and aligned with our project’s goals.
+   - We updated our prompts to refine the AI’s output, especially when it was too general. For example, we clarified the need for roommate matching to be based on specific criteria. We were satisfied when the responses were detailed and aligned with our project’s goals.
 
 10. **Did you perceive that the AI model gained and maintained contextual understanding during the conversation? E.g. did you keep having to remind the model of something introduced early on? What context did it remember and what context did it forget?**  
-    The AI maintained context well for the core elements, like UVic students and centralizing listings. However, it occasionally needed reminders for more specific details. Sometimes AI would forget about the concepts we mentioned earlier.
+    - The AI maintained context well for the core elements, like UVic students and centralizing listings. However, it occasionally needed reminders for more specific details. Sometimes AI would forget about the concepts we mentioned earlier.
 
 ---
 
